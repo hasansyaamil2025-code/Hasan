@@ -1729,7 +1729,9 @@ $${\it fy}\left(\left[ 0 , 0.01 , 0.02 , 0.03 , 0.04 , 0.05 , 0.06 ,
 \>$integrate(ds(x),x,0,2\*pi) //panjang (keliling) kurva
 
 
-$$\int_{0}^{2\,\pi}{{\it ds}\left(x\right)\;dx}$$Maxima gagal melakukan perhitungan eksak integral tersebut.
+{% raw %}
+$$\int_{0}^{2\,\pi}{{\it ds}\left(x\right)\;dx}$$
+{% endraw %}Maxima gagal melakukan perhitungan eksak integral tersebut.
 
 
 Berikut kita hitung integralnya secara umerik dengan perintah EMT.
