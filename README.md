@@ -1,16 +1,16 @@
-# Hasan
+# Hasan — GitHub Pages
 
-Repository ini berisi kumpulan hasil pekerjaan dan dokumentasi tugas akhir mata kuliah Aplikasi Komputer menggunakan Euler Math Toolbox (EMT).
+Website statis sederhana menggunakan HTML, CSS, dan JavaScript.
 
-File yang telah diunggah dalam repository ini meliputi:
-1. 6 file EMT (.en) yang berisi notebook hasil pengerjaan dan komputasi matematika menggunakan Euler Math Toolbox.
-2. 6 file Markdown (.md) yang berisi dokumentasi hasil pekerjaan dalam format Markdown.
-3. 6 file LaTeX (.tex) yang merupakan dokumen sumber untuk penyusunan laporan matematika menggunakan LaTeX.
-4. 6 file PDF (.pdf) yang merupakan hasil kompilasi dokumen dan dapat digunakan sebagai bentuk dokumentasi akhir.
-5. Kumpulan gambar plot yang dihasilkan melalui proses komputasi dan visualisasi matematika menggunakan Euler Math Toolbox.
+## Publikasi
+1. Upload `index.html`, `style.css`, dan `script.js` ke root branch `main`.
+2. Repository harus Public (untuk GitHub Free).
+3. Buka **Settings → Pages**.
+4. Pada **Build and deployment**, pilih **Deploy from a branch**.
+5. Pilih branch `main` dan folder `/ (root)`, lalu Save.
+6. Tunggu proses deployment di tab **Actions** selesai.
 
-Tools yang digunakan:
-- Euler Math Toolbox (EMT)
-- Markdown
-- LaTeX
-- GitHub
+Alamat Pages yang diharapkan:
+https://hasansyaamil2025-code.github.io/Hasan/
+
+Jika nama repository atau username berubah, sesuaikan URL.
