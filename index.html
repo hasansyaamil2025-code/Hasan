@@ -1,53 +1,225 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Halaman web Hasan">
-  <title>Hasan | GitHub Pages</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Aplikasi Komputer - Hasan</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+header {
+    background: linear-gradient(135deg, #0f172a, #134e4a);
+    text-align: center;
+    padding: 75px 20px;
+    border-bottom: 1px solid #334155;
+}
+
+header h1 {
+    font-size: clamp(28px, 5vw, 45px);
+    margin: 20px 0;
+}
+
+header p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin: 6px;
+}
+
+.label {
+    color: #5eead4;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+main {
+    max-width: 1150px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 18px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    transition: transform .25s, border-color .25s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #2dd4bf;
+}
+
+.card small {
+    color: #5eead4;
+    font-weight: bold;
+}
+
+.card h2 {
+    font-size: 22px;
+}
+
+.card p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.7;
+    flex-grow: 1;
+}
+
+a.button {
+    display: block;
+    background: #14b8a6;
+    color: #042f2e;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 9px;
+    margin-top: 10px;
+    transition: background .2s;
+}
+
+a.button:hover {
+    background: #5eead4;
+}
+
+a.secondary {
+    background: transparent;
+    border: 1px solid #475569;
+    color: #cbd5e1;
+}
+
+a.secondary:hover {
+    background: #334155;
+}
+
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    color: #94a3b8;
+    border-top: 1px solid #334155;
+    font-size: 14px;
+}
+
+footer a {
+    color: #5eead4;
+}
+</style>
 </head>
+
 <body>
-  <header class="hero">
-    <nav aria-label="Navigasi">
-      <a class="brand" href="./">HASAN</a>
-      <a href="#tentang">Tentang</a>
-      <a href="#proyek">Proyek</a>
-      <a href="#kontak">Kontak</a>
-    </nav>
-    <main>
-      <p class="eyebrow">PERSONAL WEBSITE</p>
-      <h1>Halo, saya <span>Hasan.</span></h1>
-      <p class="intro">Mahasiswa Matematika yang tertarik pada matematika, komputasi, dan pengembangan proyek digital.</p>
-      <a class="button" href="#proyek">Lihat proyek</a>
-    </main>
-    <div class="orb orb-one"></div><div class="orb orb-two"></div>
-  </header>
 
-  <section id="tentang" class="section">
-    <p class="eyebrow">ABOUT</p>
-    <h2>Tentang saya</h2>
-    <p>Situs ini merupakan halaman personal untuk memperkenalkan diri, menyimpan tautan karya, dan menampilkan proyek yang sedang saya pelajari.</p>
-  </section>
+<header>
+    <div class="label">ACADEMIC PORTFOLIO</div>
+    <h1>Portofolio Aplikasi Komputer</h1>
+    <p><strong>Hasan Syaamil Mustaqim</strong></p>
+    <p>NIM: 25030630097</p>
+    <p>Matematika S1 | Universitas Negeri Yogyakarta</p>
+</header>
 
-  <section id="proyek" class="section projects">
-    <p class="eyebrow">SELECTED WORK</p>
-    <h2>Proyek & pembelajaran</h2>
-    <div class="cards">
-      <article class="card"><h3>Matematika</h3><p>Catatan, eksplorasi konsep, dan penyelesaian masalah matematika.</p></article>
-      <article class="card"><h3>Komputasi</h3><p>Eksperimen pemrograman dan visualisasi menggunakan perangkat lunak matematika.</p></article>
-      <article class="card"><h3>Web</h3><p>Belajar membangun dan menerbitkan halaman web statis dengan GitHub Pages.</p></article>
-    </div>
-  </section>
+<main>
+    <h1>Kumpulan Tugas EMT</h1>
+    <p class="subtitle">
+        Dokumentasi pembelajaran Euler Math Toolbox,
+        LaTeX dan komputasi matematika.
+    </p>
 
-  <section id="kontak" class="section contact">
-    <p class="eyebrow">GET IN TOUCH</p>
-    <h2>Temukan saya</h2>
-    <p>Silakan kunjungi repository GitHub untuk melihat kode dan perkembangan proyek.</p>
-    <a href="https://github.com/hasansyaamil2025-code" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-  </section>
+    <div class="grid" id="tugas"></div>
+</main>
 
-  <footer>© <span id="year"></span> Hasan · Dibuat dengan HTML & CSS</footer>
-  <script src="script.js"></script>
+<footer>
+    Tugas Akhir Semester Aplikasi Komputer
+    <br><br>
+    Universitas Negeri Yogyakarta
+    <br><br>
+    <a href="https://github.com/hasansyaamil2025-code/Hasan"
+       target="_blank" rel="noopener">
+        Repository GitHub
+    </a>
+</footer>
+
+<script>
+const materi = [
+    ["Pengenalan EMT",
+     "Pengenalan perangkat lunak Euler Math Toolbox."],
+
+    ["Aljabar",
+     "Operasi aljabar, persamaan, matriks dan vektor."],
+
+    ["Plot 2D",
+     "Visualisasi fungsi dan grafik dua dimensi."],
+
+    ["Plot 3D",
+     "Visualisasi permukaan dan grafik tiga dimensi."],
+
+    ["Kalkulus",
+     "Limit, turunan, integral dan analisis fungsi."],
+
+    ["Geometri",
+     "Visualisasi dan perhitungan objek geometri."],
+
+    ["Statistika",
+     "Pengolahan, analisis dan visualisasi data."]
+];
+
+document.getElementById("tugas").innerHTML =
+    materi.map((item, i) => {
+        const file =
+            `TugasApkom${i + 2}_Hasan25030630097`;
+
+        return `
+            <article class="card">
+                <small>TUGAS ${i + 1}</small>
+                <h2>${item[0]}</h2>
+                <p>${item[1]}</p>
+
+                <a class="button"
+                   href="./${file}.pdf"
+                   target="_blank" rel="noopener">
+                   Lihat Tugas PDF
+                </a>
+
+                <a class="button secondary"
+                   href="./${file}.en" download>
+                   Unduh Notebook EMT
+                </a>
+
+                <a class="button secondary"
+                   href="./${file}.tex" download>
+                   Unduh LaTeX
+                </a>
+            </article>
+        `;
+    }).join("");
+</script>
+
 </body>
 </html>
