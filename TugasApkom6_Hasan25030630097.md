@@ -2026,8 +2026,10 @@ Berikut adalah contoh menghitung panjang parabola.
 \>$showev('integrate(sqrt(1+diff(x^2,x)^2),x,-1,1))
 
 
+{% raw %}
 $$\int_{-1}^{1}{\sqrt{4\,x^2+1}\;dx}=\frac{{\rm asinh}\; 2+2\,\sqrt{5
- }}{2}$$\>$float(%)
+ }}{2}$$
+{% endraw %}\>$float(%)
 
 
 $$\int_{-1.0}^{1.0}{\sqrt{4.0\,x^2+1.0}\;dx}=2.957885715089195$$\>x=-1:0.2:1; y=x^2; plot2d(x,y);  ...  
